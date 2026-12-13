@@ -32,6 +32,8 @@ commissioni Airbnb/Booking. Generato con
 - Catalogo completo (99 live, le pre-2026 in stato `discovered`):
   `catalog/sources.json`; glossario con riferimenti ufficiali verificati
   2026-12-13: [`knowledge/glossary.md`](courses/affitti-brevi-fisco/knowledge/glossary.md)
+- Pagine-tema approfondite il 2026-12-13: sotto-temi con estratti
+  timestampati e stato fonte per sotto-tema (indici sopra).
 - Indici generati per altri consumer: `generated/second-brain-index.md`
 
 ## Fonti ufficiali principali

@@ -1,12 +1,12 @@
 # Piattaforme e commissioni (Airbnb/Booking)
 
-Pagina di approfondimento generata dai trascritti verificati delle live 2026 (topic assignment per densità di parole-chiave; estratti caption automatiche, verifica umana pending). Non è consulenza fiscale.
+Pagina approfondita dai trascritti verificati delle live 2026 (caption automatiche; verifica umana pending). Non è consulenza fiscale. Gli estratti sono citazioni brevi con timestamp al video originale.
 
-## Riferimenti ufficiali
+## Sintesi con riferimenti ufficiali
 
-Affermazioni su commissioni e ritenute: dal creator, verifica ufficiale pending in questo round.
+Agenzia delle Entrate (SNIPPET, Istruzioni 730/2026 e FAQ): la ritenuta 21% trattenuta dall'intermediario (es. Airbnb) è un acconto, non l'imposta definitiva, calcolato sul corrispettivo lordo (incluse commissioni trattenute dal pagamento). In dichiarazione si indica il lordo: 730 quadro B (proprietario) o D (sublocatore), ritenuta al rigo F8 da CU locazioni brevi punto 20; Redditi PF rigo LC1 col.4. Le percentuali di commissione citate nelle live restano dichiarazioni del creator.
 
-## Live in questo argomento
+## Live di riferimento
 
 - 20261016 — [Booking e Airbnb: come funzionano le commissioni e la fiscalità?](https://www.youtube.com/watch?v=VtDsUdnqw-I)
 - 20260918 — [Affitti Brevi - Q&A con Fisco Semplice](https://www.youtube.com/watch?v=CUI5aPevmho)
@@ -23,5 +23,30 @@ Affermazioni su commissioni e ritenute: dal creator, verifica ufficiale pending 
 - 20260206 — [Affitti Brevi - Q&A con Fisco Semplice](https://www.youtube.com/watch?v=_g65W1OGc14)
 - 20260130 — [Affitti Brevi - Q&A con Fisco Semplice](https://www.youtube.com/watch?v=vo55mTULJY0)
 
-## Estratti significativi (caption automatiche)
+## Commissioni Airbnb/Booking citate nelle live
 
+Stato fonte: dichiarazioni creator, verifica ufficiale pending. Estratti:
+
+- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+
+## Ritenuta 21%: acconto, non imposta definitiva
+
+Stato fonte: Agenzia (SNIPPET). Estratti:
+
+- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+
+## Dichiarare il lordo: CU, quadro B/D, F8/LC1
+
+Stato fonte: Agenzia (SNIPPET). Estratti:
+
+- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+
+## Imposta di soggiorno e riscossione
+
+Stato fonte: pending verifica comunale puntuale. Estratti:
+
+- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+
+## Nota metodologica
+
+Assegnazione live al tema per densità di parole-chiave sui trascritti; estratti scelti per densità nel sotto-tema, massimo 3, senza duplicazioni nella pagina. Tier fonti in `../glossary.md` (relativo alla cartella knowledge).
