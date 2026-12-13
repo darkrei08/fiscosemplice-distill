@@ -1,0 +1,13 @@
+{
+  "courses": [
+    {
+      "config": "courses/affitti-brevi-fisco/course.json",
+      "creator_id": "fiscosemplice",
+      "id": "affitti-brevi-fisco",
+      "playlist_id": null,
+      "playlist_url": "https://www.youtube.com/@fiscosemplice/streams",
+      "title": "Affitti Brevi, Fisco e Strutture Ricettive (live)"
+    }
+  ],
+  "schema_version": 1
+}
