@@ -16,19 +16,25 @@ Ministero del Turismo FAQ BDSR (SNIPPET, pagina bot-wall in fetch): CIN obbligat
 
 Stato fonte: MinTurismo FAQ (SNIPPET). Estratti:
 
-- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+- [KeYyxkZmmAo @00:38:14](https://www.youtube.com/watch?v=KeYyxkZmmAo&t=2294) "notte singola, no? Quindi mi viene in mente vicino a eh apporti, vicino ad ospedali, vicino a eh aeroporti, quindi"
+- [KeYyxkZmmAo @00:38:16](https://www.youtube.com/watch?v=KeYyxkZmmAo&t=2296) "mente vicino a eh apporti, vicino ad ospedali, vicino a eh aeroporti, quindi o stazioni in alcuni casi, perché la"
+- [6VCiRAEumNs @00:13:25](https://www.youtube.com/watch?v=6VCiRAEumNs&t=805) "è il portoncino d'ingresso dal dal condominio, diciamo, dal ballatoio e si vedono tre portoncini blindati"
 
 ## SCIA e avvio attività imprenditoriale
 
 Stato fonte: MinTurismo FAQ (SNIPPET). Estratti:
 
-- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+- [g5xMaWwbHKM @00:04:04](https://www.youtube.com/watch?v=g5xMaWwbHKM&t=244) "Eh e successivamente procedere con apertura della partita IVA e invio della SCIA al al SUAP"
+- [g5xMaWwbHKM @00:04:08](https://www.youtube.com/watch?v=g5xMaWwbHKM&t=248) "apertura della partita IVA e invio della SCIA al al SUAP o al SUAR, se parliamo di Roma,"
+- [g5xMaWwbHKM @00:04:11](https://www.youtube.com/watch?v=g5xMaWwbHKM&t=251) "SCIA al al SUAP o al SUAR, se parliamo di Roma, e poi procedere con eh la comunicazione"
 
 ## Registrazione del contratto entro 30 giorni (RLI)
 
 Stato fonte: Agenzia guide (SNIPPET). Estratti:
 
-- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+- [6VCiRAEumNs @00:16:03](https://www.youtube.com/watch?v=6VCiRAEumNs&t=963) "detrare parliamo di property manager. Io lo intendo come property manager. >> Ah, parliamo di property manager."
+- [6VCiRAEumNs @00:18:11](https://www.youtube.com/watch?v=6VCiRAEumNs&t=1091) "veicolo della ditta individuale, se parliamo di una ditta individuale è la è il veicolo corretto, perché se parliamo"
+- [6VCiRAEumNs @00:18:13](https://www.youtube.com/watch?v=6VCiRAEumNs&t=1093) "parliamo di una ditta individuale è la è il veicolo corretto, perché se parliamo della piazza di Firenze, eh, cioè un"
 
 ## BDSR e banca dati strutture ricettive
 

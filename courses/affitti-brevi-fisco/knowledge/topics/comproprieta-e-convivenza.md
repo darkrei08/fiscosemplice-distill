@@ -14,13 +14,17 @@ Agenzia delle Entrate FAQ comproprietà (SNIPPET): entrambi i comproprietari ind
 
 Stato fonte: Agenzia FAQ (SNIPPET). Estratti:
 
-- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+- [6seVh_dm4PE @00:02:26](https://www.youtube.com/watch?v=6seVh_dm4PE&t=146) "applicare il 5% per i primi 5 anni e poi eh l'aliquota INPS che è un'aliquota del 24,48%"
+- [6seVh_dm4PE @00:02:31](https://www.youtube.com/watch?v=6seVh_dm4PE&t=151) "e poi eh l'aliquota INPS che è un'aliquota del 24,48% quindi circa 25%"
+- [6seVh_dm4PE @00:02:25](https://www.youtube.com/watch?v=6seVh_dm4PE&t=145) "Su questi €20.000 poi andrete ad applicare il 5% per i primi 5 anni e poi eh l'aliquota INPS"
 
 ## CU intestata a un solo coniuge
 
 Stato fonte: Agenzia FAQ (SNIPPET). Estratti:
 
-- (nessun estratto denso per questo sotto-tema nelle live del gruppo)
+- [6seVh_dm4PE @00:01:12](https://www.youtube.com/watch?v=6seVh_dm4PE&t=72) ">> Sì. Allora, eh nel momento in cui eh si hanno più di un immobile, sicuramente"
+- [6seVh_dm4PE @00:01:13](https://www.youtube.com/watch?v=6seVh_dm4PE&t=73) "Allora, eh nel momento in cui eh si hanno più di un immobile, sicuramente il regime forfettario eh può avere il"
+- [6seVh_dm4PE @00:08:13](https://www.youtube.com/watch?v=6seVh_dm4PE&t=493) "quella sicuramente più applicata. E della situazione in cui ci siano dei"
 
 ## Locazione della sola quota propria
 
