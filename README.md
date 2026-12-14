@@ -1,46 +1,34 @@
-# Fisco Semplice — Distillazione: Affitti Brevi, Fisco e Strutture Ricettive
+# fiscosemplice-distill
 
-Knowledge repo distillato dalle live YouTube di **Fisco Semplice**
-(`@fiscosemplice`): locazioni brevi, regime forfettario e partita IVA,
-cedolare secca, CIN/SCIA, sublocazione turistica, property manager,
-commissioni Airbnb/Booking. Generato con
-[`media-distillation-toolkit`](https://github.com/darkrei08/media-distillation-toolkit).
+Knowledge base distilled from the Fisco Semplice YouTube channel
+(affitti brevi / short-term rentals, Italian tax and compliance).
+Only Fisco Semplice content lives here; MicioDev content lives in
+`darkrei08/miciodev-distill`, and the processing code lives in
+`darkrei08/media-distillation-toolkit`.
 
-> Contenuti descrittivi da trascrizioni automatiche, verifica umana
-> pending. Non è consulenza fiscale: per decisioni operative usa le
-> fonti ufficiali in `knowledge/glossary.md`.
+## Verified coverage (2026 scope)
 
-## Indice degli argomenti
+- 82 complete transcripts from audio ASR: 32 long-form 2026 videos
+  (31 live + 1 short) and 50 non-live 2026 shorts already downloaded.
+- 5 long-form sources had sparse ASR (50-1034 words); targeted window
+  retranscription raised them to 1623-4733 words with 0 low-density
+  windows (whisper.cpp Vulkan, 2026-12-14).
+- Catalog: 149 source IDs, 109 with distilled transcripts. The 27
+  pre-2026 transcripts were archived privately and are excluded from
+  active coverage; deleted 2025 media are not re-downloaded.
 
-| Argomento | Live 2026 |
-| --- | --- |
-| [Cedolare secca e redditi da locazione breve](courses/affitti-brevi-fisco/knowledge/topics/cedolare-secca-e-redditi.md) | 5 |
-| [Regime forfettario e partita IVA](courses/affitti-brevi-fisco/knowledge/topics/forfettario-e-partita-iva.md) | 5 |
-| [Adempimenti: CIN, SCIA, registrazione](courses/affitti-brevi-fisco/knowledge/topics/adempimenti-cin-scia-registrazione.md) | 3 |
-| [Sublocazione turistica e property manager](courses/affitti-brevi-fisco/knowledge/topics/sublocazione-e-property-manager.md) | 3 |
-| [Piattaforme e commissioni (Airbnb/Booking)](courses/affitti-brevi-fisco/knowledge/topics/piattaforme-e-commissioni.md) | 14 |
-| [Comproprietà e convivenza: chi dichiara i redditi](courses/affitti-brevi-fisco/knowledge/topics/comproprieta-e-convivenza.md) | 0 |
-| [Inquadramento: locazione breve vs casa vacanze](courses/affitti-brevi-fisco/knowledge/topics/inquadramento-locazione-breve.md) | 1 |
+## Navigation
 
-## Copertura e verifica
+- `transcripts/INDEX.md` — every transcript by topic.
+- `courses/affitti-brevi-fisco/knowledge/topics/` — distilled topic notes.
+- `courses/affitti-brevi-fisco/knowledge/glossary.md`, `practices.md`.
+- `docs/coverage-2026.md` — generated coverage counters and limits.
+- `catalog/sources.json` — canonical source manifest.
 
-- Live 2026 (gennaio-dicembre): **31/31 trascritte e verificate** — report in
-  [`courses/affitti-brevi-fisco/knowledge/verification.md`](courses/affitti-brevi-fisco/knowledge/verification.md)
-  (copertura 100%, zero flag su tutte).
-- Lezioni distillate con mappa del corso:
-  [`courses/affitti-brevi-fisco/course-map.md`](courses/affitti-brevi-fisco/course-map.md)
-- Catalogo completo (99 live, le pre-2026 in stato `discovered`):
-  `catalog/sources.json`; glossario con riferimenti ufficiali verificati
-  2026-12-13: [`knowledge/glossary.md`](courses/affitti-brevi-fisco/knowledge/glossary.md)
-- Pagine-tema approfondite il 2026-12-13: sotto-temi con estratti
-  timestampati e stato fonte per sotto-tema (indici sopra).
-- Indici generati per altri consumer: `generated/second-brain-index.md`
+## Evidence boundaries
 
-## Fonti ufficiali principali
-
-- Agenzia delle Entrate — cedolare secca locazioni brevi (21%/26% dal 2024):
-  https://infoprecompilata.agenziaentrate.gov.it/portale/w/faq-ho-piu-redditi-derivanti-da-locazione-breve-come-sono-trattati-nella-dichiarazione-precompilata-?
-- Ministero del Turismo — FAQ BDSR/CIN:
-  https://www.ministeroturismo.gov.it/faq-banca-dati-strutture-ricettive-bdsr/
-- Trascrizioni complete non redistribuite (vedi `NOTICE.md`); le note
-  contengono estratti brevi con timestamp verso i video originali.
+- Transcripts are ASR output, `verification: pending` until human review.
+- Coverage claims come from `media_distill/speech_coverage.py` (real
+  segment intervals vs independent speech detection), never from the
+  last timestamp alone. See `docs/coverage-2026.md`.
+- See `NOTICE.md` for the publication policy for full transcripts.
